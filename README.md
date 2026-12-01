@@ -18,4 +18,4 @@ gcc main.c -o electricity-analyzer
 
 ## Author
 
-Made by **Sandeep Prajapat**"
+Made by **Sandeep Prajapat**
