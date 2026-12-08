@@ -1,21 +1,45 @@
-"# Electricity Analyzer
+# Electricity Analyzer
 
-A C program for analyzing 3 x 3 electricity data matrices.
+1. Project Description
+Electricity Analyzer is a C language-based project that uses 3×3 matrices to manage and analyze electricity data.
+2. Objective
+The main objective of this project is to perform different matrix operations on electricity data.
 
-## Features
+3. Features
+1. Display Matrix
+2. Matrix Addition
+3. Matrix Transpose
+4. Sparse Matrix
+5. Exit System
 
-- Display Matrix A
-- Add Matrix A and Matrix B
-- Find the transpose of Matrix A
-- Display the sparse matrix representation of Matrix A
+4. Technologies Used
+- Programming Language: C
+- Compiler: GCC
+- IDE: Visual Studio Code
+- Concepts: 2D Arrays, Loops, Functions, Switch Case
 
-## Compile and Run
+5. How to Run
+
+Step 1: Open the project folder in VS Code.
+
+Step 2: Open Terminal.
+
+Step 3: Compile the program:
 
 ```bash
-gcc main.c -o electricity-analyzer
-./electricity-analyzer
+gcc Electricity_Analyzer.c -o Electricity_Analyzer.exe
 ```
 
-## Author
+Step 4: Run the program:
 
-Made by **Sandeep Prajapat**
+```bash
+Electricity_Analyzer.exe
+```
+
+6. Project Requirements
+- GCC Compiler
+- Visual Studio Code or any C IDE
+- Windows Operating System
+
+7. Conclusion
+This project helps students understand matrix operations, 2D arrays, loops and conditional statements using a simple electricity data analysis system.
